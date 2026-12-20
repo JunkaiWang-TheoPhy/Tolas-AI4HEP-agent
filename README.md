@@ -11,3 +11,9 @@ An MCP server exposing scholarly kinship tools powered by INSPIRE (literature/ci
 - Compute **Kin(A,B)** = α·BibliographicCoupling + β·CoCitation + η·(φ_{A→B}+φ_{B→A})/2.  
 - MCP tools: `pair_relation`, `citation_contexts`, `ingest_pdf`, `parse_pdf_tei`, `resolve_work`, `build_citation_graph`.
  
+
+
+## License
+
+Original work in this repository is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Third-party materials retain their own terms.
+In particular, [JHEP.bst](hackathon/LatexNew/JHEP.bst) and [jheppub.sty](hackathon/LatexNew/jheppub.sty) remain under the LaTeX Project Public License as stated in their headers.
